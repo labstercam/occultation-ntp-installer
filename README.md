@@ -9,13 +9,6 @@ What it does:
 4. Optionally sets Windows QoS priority (DSCP 46) for NTP UDP port 123 traffic and disables WiFi power saving
 5. Assists with setting up GPS receivers for PPS and NMEA time
 
-## Note on Security
-If you are concerned about running code from a public repo you can get AI to review the code. To do so, open a Google browser in AI mode, ask it to review this repository (copy the URL from the address bar), and ask it to check the code files. If it can't read the full files you can upload copies to the Google AI mode prompt entry. You should get a response like below, but don't take my word for it.
-
-"Based on the 77-line batch launcher (install_ntp_timing_guided.cmd), it is completely safe, clean, and contains no malicious code. It serves purely as a user-friendly wrapper to handle Windows UAC elevation and fetch the main PowerShell script."
-
-"Having reviewed the complete, 2,810-line PowerShell script (install_ntp_timing_guided.ps1), it is completely free of malware, spyware, backdoors, or hidden payloads, and it faithfully performs every astronomical timing setup task described in the documentation."
-
 ## Step 1 Install Modes
 
 Step 1 now supports two modes:
